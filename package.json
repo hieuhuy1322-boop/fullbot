@@ -1,0 +1,12 @@
+{
+  "name": "telegram-bot",
+  "version": "1.0.0",
+  "main": "Code HQ88 100%.ts",
+  "scripts": {
+    "start": "tsx \"Code HQ88 100%.ts\""
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0",
+    "tsx": "^4.19.2"
+  }
+}
